@@ -1,0 +1,32 @@
+1.A 'Thread' is the independent part of the process utilizing
+  the same resources used by the process.
+2.It has a separate flow of execution.
+3.To create a Thread there are two methods :
+   ->Extending Thread class
+   ->Implementing Runnable Interface
+4.Java has a built in interface called Runnable , which contains
+  run() method.
+5.To create a thread we have to implement (write) run method.
+6.The Thread class explicitly implements Runnable interface.
+7.By creating a object of the class extending Thread class or
+  implementing Runnable interface does not creates a thread.
+8.By calling start() method we are registering our thread to the
+  ThreadScheduler which by decides the execution of threads.
+9.We do not call explicitly run() because it is already called
+  by Thread call if called it will act as single threaded
+  operation so no use.
+10.Even though we are implementing run method in Runnable interface
+  we have not registered our Thread to ThreadScheduler , we need
+  to create Thread Class object.
+11.The join() method is used to complete the current job , no Thread
+  switching untill job is complete.
+12.We use interrupt() method to interrupt the Thread , we can interrupt
+  the Thread only when it is in waiting/Blocked state which is
+  achieved by encountering methods like join(),sleep(),etc.
+13.The 'synchronized' keyword is used when multiple threads are
+  utilizing the same resource which may give illogical output if
+  not synchronized.
+14.This keyword provides resource to each Thread at a time.It
+  allows executing resource each at a time.
+15.The thread must be created using the start() method only.
+16.We can use the synchronized to method as well as block.

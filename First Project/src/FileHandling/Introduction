@@ -1,0 +1,16 @@
+1.The classes like FileReader,FileWriter,BufferedReader,BufferWriter reads
+data from the file character by character.
+2.The class like FileInputStream reads data from the file byte by byte.
+3.File is a class that creates only a file object , it is generally not used to read and write .
+4.File class has functions like createNewFile and mkdir to create a new file and directory.
+5.To create file inside the directory just follow
+               File dir=new File("PW.txt");
+               File f1=new File(dir,"NewPW.txt");
+6.The File class acts as a pointer if the file exists then it starts pointing to the file
+else it points the file object.
+7.Fileobject.exits()------>This method is used to check if file exists
+8.Fileobject.lenght()------>This method gives the total no of characters in the file.
+9.ObjectInputStream and ObjectOutputStream are the classes used for reading and writing object from the
+  file and to the file.
+             ObjectInputStream ob=new ObjectInputStream(new FileInputStream("FileName"));
+             ObjectOutputStream ob=new ObjectOutputStream(new FileOutputStream("FileName"));
